@@ -1,0 +1,60 @@
+{
+  "name": "@selaras/desktop",
+  "productName": "Selaras",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Gabungan live chat multi-platform",
+  "author": "Arya Permadi",
+  "main": "dist/main.cjs",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "electron .",
+    "e2e": "node scripts/build.mjs && node e2e/smoke.cjs",
+    "dev": "node scripts/build.mjs && electron .",
+    "dist": "node scripts/build.mjs && electron-builder --publish never"
+  },
+  "build": {
+    "appId": "io.sadutzz.selaras",
+    "productName": "Selaras",
+    "executableName": "selaras",
+    "publish": null,
+    "files": [
+      "dist/**",
+      "package.json"
+    ],
+    "directories": {
+      "output": "../../release"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "linux": {
+      "target": "AppImage",
+      "category": "Network"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@selaras/adapters": "workspace:*",
+    "@selaras/chat-core": "workspace:*",
+    "@selaras/shared": "workspace:*",
+    "@selaras/storage": "workspace:*",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-virtuoso": "^4.18.26",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.2",
+    "zustand": "^5.1.0"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "selaras",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter @selaras/desktop dev",
+    "build": "pnpm --filter @selaras/desktop build",
+    "start": "pnpm --filter @selaras/desktop start",
+    "dist": "pnpm --filter @selaras/desktop dist",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "electron": "^45.7.0",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  }
+}

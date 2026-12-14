@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+}
+:root { --bg:#0e1015; --panel:#151821; --raised:#1e222e; --line:#282d3b; --fg:#e8eaf0; --muted:#8d94a8; --accent:#7c6cff; color-scheme:dark; }
+:root[data-theme='light'] { --bg:#f6f7fa; --panel:#ffffff; --raised:#edeff5; --line:#dde0e9; --fg:#171a23; --muted:#606779; --accent:#5b48e8; color-scheme:light; }
+html, body, #root { height: 100%; margin: 0; overflow: hidden; }
+body { background: var(--bg); color: var(--fg); font-family: system-ui, 'Segoe UI', sans-serif; font-size: 13px; }
+input, select { background: var(--raised); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; color: var(--fg); min-width: 0; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+/* Tidak memakai group-hover Tailwind: varian itu nonaktif bila OS melaporkan (hover: none), mis. PC layar sentuh. */
+.row-actions { display: none; }
+.group:hover .row-actions, .group:focus-within .row-actions { display: flex; }
