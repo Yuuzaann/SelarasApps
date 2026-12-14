@@ -57,7 +57,6 @@ An **API key** is enough; no OAuth or client secret. Each user uses their own ke
 6. In Selaras, open the **Akun** (Account) tab, paste the key, and click **Simpan** (Save).
 7. In the **Sesi** tab, choose **YouTube**, paste the URL or ID of a video that is **currently live**, then click **Tambah sesi**.
 
-> Never put your API key in code, the README, screenshots, or GitHub issues. If it leaks, delete it and create a new one.
 
 #### Quota
 
