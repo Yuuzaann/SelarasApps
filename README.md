@@ -28,8 +28,8 @@
 Requirements: [Git](https://git-scm.com/), [Node.js](https://nodejs.org/) 22+, pnpm 10 (`npm install -g pnpm@10`), Windows or Linux.
 
 ```bash
-git clone https://github.com/<username>/<repo>.git
-cd <repo>
+git clone https://github.com/Yuuzaann/SelarasApps.git
+cd SelarasApps
 pnpm install
 pnpm dev
 ```
@@ -129,7 +129,7 @@ packages/storage    SQLite history
 
 ### License
 
-Not decided yet.
+[MIT](LICENSE) © 2026 Arya Permadi
 
 ---
 
@@ -176,8 +176,8 @@ Not decided yet.
 #### Langkah
 
 ```bash
-git clone https://github.com/<username>/<nama-repo>.git
-cd <nama-repo>
+git clone https://github.com/Yuuzaann/SelarasApps.git
+cd SelarasApps
 pnpm install
 pnpm dev
 ```
@@ -293,4 +293,4 @@ Teknologi: Electron, TypeScript, React, Tailwind CSS, Zustand, Zod, Vite, Vitest
 
 ### Lisensi
 
-Belum ditentukan.
+[MIT](LICENSE) © 2026 Arya Permadi
